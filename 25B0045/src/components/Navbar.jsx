@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { Heart, Activity, User, LogOut } from 'lucide-react';
+import { Heart, Activity, User, LogOut, Italic } from 'lucide-react';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -20,6 +20,7 @@ const Navbar = () => {
           <Heart className="icon-logo" />
           <span>CityCare Hospital</span>
         </Link>
+        <h2>Roll No:25B0045</h2>
         <div className="nav-links">
           <Link to="/">Home</Link>
           <Link to="/doctors">Doctors</Link>
